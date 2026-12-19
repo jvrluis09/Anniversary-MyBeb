@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Anniversary ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #3d001c, #a00045, #ff6b91);
+    font-family: Georgia, serif;
+    color: white;
+    overflow-x: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    padding: 35px 20px;
+    position: relative;
+    z-index: 2;
+}
+
+h1 {
+    font-size: clamp(2.3rem, 7vw, 4rem);
+    color: #ffe1eb;
+    text-shadow: 0 0 20px #ff7ba7;
+    animation: glow 2s infinite alternate;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    margin-top: 12px;
+    color: #ffd1df;
+    letter-spacing: 2px;
+}
+
+/* FLOWER BOUQUET */
+
+.bouquet {
+    position: relative;
+    height: 320px;
+    margin: 25px auto 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rose {
+    position: absolute;
+    font-size: 85px;
+    filter: drop-shadow(0 5px 12px #ff174f);
+    animation: bloom 3s ease-in-out infinite alternate;
+}
+
+.rose:nth-child(1) {
+    transform: translate(-105px, 10px) rotate(-15deg);
+    font-size: 75px;
+}
+
+.rose:nth-child(2) {
+    transform: translate(100px, 10px) rotate(15deg);
+    font-size: 75px;
+}
+
+.rose:nth-child(3) {
+    transform: translate(0, -65px);
+    font-size: 95px;
+}
+
+.rose:nth-child(4) {
+    transform: translate(-55px, 95px) rotate(-10deg);
+    font-size: 70px;
+}
+
+.rose:nth-child(5) {
+    transform: translate(55px, 95px) rotate(10deg);
+    font-size: 70px;
+}
+
+.rose:nth-child(6) {
+    transform: translate(-175px, -65px) rotate(-20deg);
+    font-size: 48px;
+}
+
+.rose:nth-child(7) {
+    transform: translate(175px, -65px) rotate(20deg);
+    font-size: 48px;
+}
+
+@keyframes bloom {
+    from { scale: 0.92; }
+    to { scale: 1.08; }
+}
+
+/* BOUQUET WRAP */
+
+.wrap {
+    position: absolute;
+    bottom: 0;
+    width: 180px;
+    height: 105px;
+    background: linear-gradient(135deg, #ffb3c9, #e60050);
+    clip-path: polygon(15% 0, 85% 0, 100% 100%, 0 100%);
+    border-bottom: 5px solid #ffc5d6;
+}
+
+.ribbon {
+    position: absolute;
+    bottom: 12px;
+    font-size: 35px;
+    z-index: 1;
+}
+
+/* MESSAGE */
+
+.message {
+    margin-top: 15px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #ffe6ed;
+}
+
+button {
+    margin-top: 25px;
+    padding: 14px 30px;
+    border: 2px solid white;
+    border-radius: 30px;
+    background: #ff174f;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 20px #ff8eaa;
+}
+
+button:hover {
+    background: #ff6b91;
+    transform: scale(1.08);
+}
+
+/* ANNIVERSARY LETTER */
+
+.hidden-message {
+    display: none;
+    margin-top: 25px;
+    padding: 25px 20px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid #ffc5d6;
+    line-height: 1.9;
+    text-align: center;
+    animation: appear 1s ease;
+    box-shadow: 0 0 25px rgba(255, 105, 145, 0.3);
+}
+
+.hidden-message h2 {
+    color: #ffe1eb;
+    margin-bottom: 20px;
+    font-size: 1.7rem;
+    text-shadow: 0 0 15px #ff80ab;
+}
+
+.hidden-message p {
+    margin-bottom: 18px;
+    font-size: 1rem;
+    color: #fff0f5;
+}
+
+.love-ending {
+    color: #ffdae6;
+    font-weight: bold;
+    font-size: 1.15rem;
+    margin-top: 20px;
+}
+
+/* FLOATING HEARTS */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    animation: floatUp linear infinite;
+    opacity: 0.8;
+    pointer-events: none;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #ff80ab; }
+    to { text-shadow: 0 0 30px #fff, 0 0 50px #ff4081; }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+footer {
+    margin-top: 25px;
+    font-size: 13px;
+    color: #ffd1df;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Happy Anniversary Beb! ❤️</h1>
+
+    <p class="subtitle">
+        A bouquet of love, just for you 🌷
+    </p>
+
+    <div class="bouquet">
+
+        <div class="rose">🌹</div>
+        <div class="rose">🌹</div>
+        <div class="rose">🌺</div>
+        <div class="rose">🌹</div>
+        <div class="rose">🌹</div>
+        <div class="rose">🌸</div>
+        <div class="rose">🌸</div>
+
+        <div class="wrap"></div>
+        <div class="ribbon">🎀</div>
+
+    </div>
+
+    <div class="message">
+        A new chapter of love, laughter, and beautiful memories.
+        <br>
+        Every moment with you is a gift worth celebrating.
+        <br>
+        Here's to more years of loving each other! ❤️
+    </div>
+
+    <button onclick="showMessage()">
+        Click Me to Open Your Surprise 💌
+    </button>
+
+    <!-- ANNIVERSARY LETTER -->
+
+    <div class="hidden-message" id="surprise">
+
+        <h2>To My Favorite Person ❤️</h2>
+
+        <p>
+            Happy, happy first anniversary, beb ko! ❤️
+            Who would've thought that a simple coincidence
+            in Roblox would lead me to someone as special as you?
+        </p>
+
+        <p>
+            We met while playing SDF, when I was just jokingly looking
+            for a dance partner, not knowing that I would end up
+            finding someone who would become such a big part
+            of my life. It was an unexpected meeting, but probably
+            one of the sweetest coincidences that ever happened to me.
+        </p>
+
+        <p>
+            Thank you for always being there for me through all
+            the ups and downs, for staying by my side, and for
+            making me feel loved even on days when things aren't easy
+            and to all my WHAT IFs.
+        </p>
+
+        <p>
+            You make my days full of happiness whenever I'm with you.
+            Even though we're very far apart from each other,
+            I still feel your presence, beb ko, and I hope you
+            always feel mine too.
+        </p>
+
+        <p>
+            Distance may keep us from being together physically,
+            but it will never change how much you mean to me.
+            I'm so grateful that our paths crossed, even if it all
+            started with just looking for a dance partner in a game.
+            Who knew that one little coincidence would turn into
+            a love story like ours?
+        </p>
+
+        <p>
+            Here's to more memories, more laughter, more kulit moments,
+            more anniversaries, and more years of choosing each other.
+        </p>
+
+        <div class="love-ending">
+            I LOVE YOU SO VERY SUPER DUPER MORER TO THE MOREST MUCH,
+            BEB KO! 💗🌹🫪
+        </div>
+
+    </div>
+
+    <footer>
+        @ Made with Love, for My Beb. 🌹🫪
+    </footer>
+
+</div>
+
+<script>
+
+function showMessage() {
+
+    const message = document.getElementById("surprise");
+
+    if (message.style.display === "block") {
+        message.style.display = "none";
+    } else {
+        message.style.display = "block";
+    }
+
+}
+
+// Floating hearts animation
+
+const hearts = ["❤️", "💕", "💗", "💖", "🌸", "🌹", "🫪"];
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    heart.innerHTML = hearts[
+        Math.floor(Math.random() * hearts.length)
+    ];
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        (15 + Math.random() * 25) + "px";
+
+    heart.style.animationDuration =
+        (5 + Math.random() * 6) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 11000);
+
+}
+
+setInterval(createHeart, 400);
+
+</script>
+
+</body>
+</html>
